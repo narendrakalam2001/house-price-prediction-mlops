@@ -1,0 +1,4 @@
+{
+  "model_name": "house_model_CatBoost_v1.joblib",
+  "model_card_path": "house_models\\model_card_CatBoost_v1.json"
+}

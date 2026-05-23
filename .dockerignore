@@ -1,0 +1,51 @@
+# ============================================================
+# .dockerignore — House Price Prediction ML System
+# ============================================================
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Notebooks (not needed in container)
+notebooks/
+*.ipynb
+.ipynb_checkpoints/
+
+# Docs + screenshots (not needed in container)
+docs/
+
+# Test files (not needed in runtime image)
+tests/
+
+# Git
+.git/
+.gitignore
+
+# IDE
+.vscode/
+.idea/
+
+# Local env files
+.env
+*.env
+
+# Raw data (model is copied explicitly — data not needed at runtime)
+data/AmesHousing.csv
+data/train.csv
+data/test.csv
+
+# MLflow local tracking (not needed in container)
+mlruns/
+mlartifacts/
+
+# OS
+.DS_Store
+Thumbs.db

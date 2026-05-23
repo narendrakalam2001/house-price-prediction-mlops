@@ -1,0 +1,70 @@
+[
+  {
+    "decision": "REJECTED",
+    "reason": "Gates failed: RMSE improvement +0.0000 < 0.005 (challenger RMSE=0.1264 vs champion=0.1264)",
+    "evaluated_at": "2026-05-17 15:27:15",
+    "challenger_name": "CatBoost",
+    "challenger_rmse_log": 0.1264,
+    "challenger_r2": 0.9053,
+    "challenger_gap": 0.0578,
+    "champion_name": "CatBoost",
+    "champion_rmse_log": 0.1264,
+    "champion_r2": 0.9053,
+    "gates": {
+      "rmse_improvement_passed": false,
+      "r2_passed": true,
+      "gap_passed": true
+    }
+  },
+  {
+    "decision": "REJECTED",
+    "reason": "Gates failed: RMSE improvement +0.0000 < 0.005 (challenger RMSE=0.1264 vs champion=0.1264)",
+    "evaluated_at": "2026-05-17 19:55:07",
+    "challenger_name": "CatBoost",
+    "challenger_rmse_log": 0.1264,
+    "challenger_r2": 0.9053,
+    "challenger_gap": 0.0578,
+    "champion_name": "CatBoost",
+    "champion_rmse_log": 0.1264,
+    "champion_r2": 0.9053,
+    "gates": {
+      "rmse_improvement_passed": false,
+      "r2_passed": true,
+      "gap_passed": true
+    }
+  },
+  {
+    "decision": "REJECTED",
+    "reason": "Gates failed: RMSE improvement +0.0000 < 0.005 (challenger RMSE=0.1294 vs champion=0.1294)",
+    "evaluated_at": "2026-05-18 07:35:24",
+    "challenger_name": "CatBoost",
+    "challenger_rmse_log": 0.1294,
+    "challenger_r2": 0.9007,
+    "challenger_gap": 0.0601,
+    "champion_name": "CatBoost",
+    "champion_rmse_log": 0.1294,
+    "champion_r2": 0.9007,
+    "gates": {
+      "rmse_improvement_passed": false,
+      "r2_passed": true,
+      "gap_passed": true
+    }
+  },
+  {
+    "decision": "REJECTED",
+    "reason": "Gates failed: RMSE improvement +0.0000 < 0.005 (challenger RMSE=0.1264 vs champion=0.1264)",
+    "evaluated_at": "2026-05-18 14:50:51",
+    "challenger_name": "CatBoost",
+    "challenger_rmse_log": 0.1264,
+    "challenger_r2": 0.9053,
+    "challenger_gap": 0.0578,
+    "champion_name": "CatBoost",
+    "champion_rmse_log": 0.1264,
+    "champion_r2": 0.9053,
+    "gates": {
+      "rmse_improvement_passed": false,
+      "r2_passed": true,
+      "gap_passed": true
+    }
+  }
+]
