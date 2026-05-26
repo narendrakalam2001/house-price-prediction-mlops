@@ -56,13 +56,13 @@ while maintaining bank-grade accuracy and explainability.
 ## 🌐 Live Demo
 
 🚀 **House Price API (Live)**
-👉 [house-price-prediction-mlops.onrender.com](https://house-price-prediction-mlops.onrender.com)
+👉 [house-price-prediction-mlops.onrender.com](https://house-price-prediction-mlops-bam8.onrender.com)
 
 📊 **Monitoring Dashboard (Live)**
-👉 [YOUR-STREAMLIT-LINK.streamlit.app](https://YOUR-STREAMLIT-LINK.streamlit.app)
+👉 [house-price-prediction-mlops.streamlit.app](https://house-price-prediction-mlops-l9ybvbdwupbedch3edwigw.streamlit.app/)
 
 📄 **API Docs (Swagger UI)**
-👉 [house-price-prediction-mlops.onrender.com/docs](https://house-price-prediction-mlops.onrender.com/docs)
+👉 [house-price-prediction-mlops.onrender.com/docs](https://house-price-prediction-mlops-bam8.onrender.com/docs)
 
 ---
 
@@ -155,7 +155,7 @@ Count and share across AFFORDABLE / MID_RANGE / PREMIUM / LUXURY bands.
 
 Per-feature PSI scores with 🟢 OK / 🟡 MODERATE / 🔴 CRITICAL thresholds.
 
-![Drift Report](docs/screenshots/Feature_Drift_Report.png)
+![Drift Report](docs/screenshots/feature_drift_report.png)
 
 ### Feature Drift — Top 10 PSI Scores
 
@@ -165,7 +165,7 @@ Per-feature PSI scores with 🟢 OK / 🟡 MODERATE / 🔴 CRITICAL thresholds.
 
 Live prediction log with price band and decision columns.
 
-![Recent Predictions](docs/screenshots/Recent_Predictions.png)
+![Recent Predictions](docs/screenshots/recent_predictions.png)
 
 ---
 
