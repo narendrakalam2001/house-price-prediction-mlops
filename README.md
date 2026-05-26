@@ -66,6 +66,12 @@ while maintaining bank-grade accuracy and explainability.
 
 ---
 
+## 🎬 System Demo
+
+![System Demo](docs/gifs/system_demo.gif)
+
+---
+
 ## 🏗 System Architecture
 
 ![Architecture](docs/architecture/system_architecture.svg)
