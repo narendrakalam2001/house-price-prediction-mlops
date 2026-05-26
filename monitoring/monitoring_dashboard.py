@@ -43,7 +43,7 @@ st.title("🏠 House Price Prediction — Monitoring Dashboard")
 # ── API URL ───────────────────────────────────────────────────
 API_URL = os.getenv(
     "HOUSE_PRICE_API_URL",
-    "http://127.0.0.1:8000"
+    "https://house-price-prediction-mlops-bam8.onrender.com"
 ) + "/predict"
 
 # ── Thresholds ────────────────────────────────────────────────
